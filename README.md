@@ -6,7 +6,7 @@
 
 A from-scratch implementation of a Federated Learning system in Python built without high-level deep learning frameworks so that the core mechanics (model training, FedAvg aggregation, and differential privacy) are fully transparent and inspectable, not hidden behind library abstractions.
 
-The system simulates multiple clients collaboratively training a shared neural network **without ever sharing raw data** — only model updates are communicated, and those updates are further protected with differential privacy before aggregation.
+The system simulates multiple clients collaboratively training a shared neural network **without ever sharing raw data** - only model updates are communicated, and those updates are further protected with differential privacy before aggregation.
 
 -------
 
@@ -183,4 +183,4 @@ Building this project deepened my understanding of:
 
 ## License
 
-MIT — feel free to use, adapt, and build on this.
+MIT - feel free to use, adapt, and build on this.
